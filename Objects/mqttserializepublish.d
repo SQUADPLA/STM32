@@ -1,0 +1,10 @@
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTSerializePublish.c
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTPacket.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTConnect.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTPacket.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTPublish.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTSubscribe.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\MQTTUnsubscribe.h
+.\objects\mqttserializepublish.o: Hardware\mqtt\StackTrace.h
+.\objects\mqttserializepublish.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\mqttserializepublish.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

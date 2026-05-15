@@ -1,0 +1,10 @@
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTSubscribeClient.c
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTPacket.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTConnect.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTPacket.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTPublish.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTSubscribe.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\MQTTUnsubscribe.h
+.\objects\mqttsubscribeclient.o: Hardware\mqtt\StackTrace.h
+.\objects\mqttsubscribeclient.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\mqttsubscribeclient.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
